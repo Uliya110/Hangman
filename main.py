@@ -85,7 +85,10 @@ def hangman():
             print(r"     /|\     ")
             print(r"     / \     ")
             break
-
+with open('main.txt', 'r', encoding='utf-8') as f:
+    w = f.read().splitlines()
+print('Слова из игры, подсказка:')
+print(w[0] + '\n')
 name = input("Enter your name: ")
 print(f"Welcome {name}")
 print("=====================")
